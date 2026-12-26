@@ -83,7 +83,7 @@ export default function BranchesPage() {
         </div>
 
         {/* At a glance */}
-        <div className="max-w-4xl mx-auto mb-16 overflow-x-auto rounded-xl" style={{ border: '1px solid rgba(192,161,114,0.12)' }}>
+        <div className="max-w-4xl mx-auto mb-8 overflow-x-auto rounded-xl" style={{ border: '1px solid rgba(192,161,114,0.12)' }}>
           <table className="w-full text-left" style={{ fontFamily: "var(--font-crimson), serif" }}>
             <caption className="sr-only">The six branches of philosophy at a glance</caption>
             <thead>
@@ -110,6 +110,16 @@ export default function BranchesPage() {
             </tbody>
           </table>
         </div>
+
+        {/* Free map offer, right under the table it prints */}
+        <FreeChapterCard
+          className="max-w-4xl mx-auto mb-16"
+          location="branches-index"
+          eyebrow="Free printable"
+          lead="map"
+          heading="Get the branches on one page"
+          body="A printable map of all six branches: the question each one asks, its main areas and its key thinkers. You also get Chapter 1 of the Companion Guide and a 14-week study plan. Enter your email and all three are yours right away."
+        />
 
         {/* The six branches */}
         <div className="max-w-4xl mx-auto space-y-6 mb-16">
@@ -218,14 +228,6 @@ export default function BranchesPage() {
             <Link href="/start/" className="link-hover" style={{ color: '#c0a172' }}>where to start with philosophy</Link>.
           </p>
         </section>
-
-        {/* Free chapter offer between Branches and Schools */}
-        <FreeChapterCard
-          className="max-w-3xl mx-auto mb-20"
-          location="branches-index"
-          heading="New to philosophy? Start here."
-          body="The Companion Guide tells philosophy's story era by era. Get Chapter 1 (Ancient Philosophy) free, plus a printable 14-week study plan that also works through the branches."
-        />
 
         <div className="max-w-5xl mx-auto"><div className="gold-line" /></div>
 

@@ -10,6 +10,9 @@ interface Props {
   location: string;
   heading?: string;
   body?: string;
+  eyebrow?: string;
+  // Which free download the card promises first (see EmailCapture).
+  lead?: 'chapter' | 'map';
   className?: string;
 }
 
@@ -18,6 +21,8 @@ export default function FreeChapterCard({
   location,
   heading = 'Start the story of philosophy, free',
   body = DEFAULT_BODY,
+  eyebrow = 'Free chapter',
+  lead = 'chapter',
   className = '',
 }: Props) {
   return (
@@ -34,7 +39,7 @@ export default function FreeChapterCard({
         className="text-xs uppercase mb-2"
         style={{ color: '#c0a172', letterSpacing: '0.15em', fontFamily: 'var(--font-crimson), serif' }}
       >
-        Free chapter
+        {eyebrow}
       </p>
       <h2
         className="text-xl font-bold mb-2"
@@ -48,7 +53,7 @@ export default function FreeChapterCard({
       >
         {body}
       </p>
-      <EmailCapture variant="card" location={location} />
+      <EmailCapture variant="card" location={location} lead={lead} />
       <div className="flex flex-wrap items-center justify-between gap-x-4 gap-y-2 mt-4 text-sm">
         <span style={{ color: '#78909c' }}>No spam. Unsubscribe anytime.</span>
         <Link
